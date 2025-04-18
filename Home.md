@@ -1,0 +1,1 @@
+Azure Data Engineering Project with Azure Devops,Unity Catalog and DLT This project showcases an end-to-end Azure Data Engineering solution using Azure Data Factory, Azure DevOps, and Azure Databricks with Unity Catalog.
